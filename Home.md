@@ -1,1 +1,1 @@
-Welcome to the remind wiki!
+This wiki is not used.
